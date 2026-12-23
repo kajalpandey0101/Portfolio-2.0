@@ -202,6 +202,29 @@ export default function Experience() {
                   <CalendarIcon /> Jan 2026 – Present
                 </p>
               </div>
+
+              <div className="border-t border-zinc-800/80" />
+
+              {/* Item 4: Backend Developer — MarkMyMeet */}
+              <div className="relative">
+                <span className="absolute top-1.5 -left-6 h-3 w-3 rounded-full bg-[#db7730] shadow-[0_0_10px_rgba(219,119,48,0.85)]" />
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h4 className="text-base font-semibold text-white">
+                    Backend Developer — MarkMyMeet
+                  </h4>
+                  <span className="rounded-full border border-[#db7730]/40 bg-[#db7730]/15 px-2.5 py-0.5 text-xs font-medium text-[#db7730]">
+                    Backend
+                  </span>
+                </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">
+                  Developed and maintained backend APIs and database schemas for
+                  a patient appointment booking platform, handling scheduling
+                  workflows, slot management, and secure user authentication.
+                </p>
+                <p className="mt-2 flex items-center gap-1.5 text-xs text-zinc-500">
+                  <CalendarIcon /> Jan 2025 – Mar 2025
+                </p>
+              </div>
             </div>
           </div>
         </div>
